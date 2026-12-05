@@ -3,3 +3,14 @@
 __pycache__/
 *.pyc
 healthcare-insights-agent/
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+physiological_cycles.csv
+sleeps.csv
+workouts.csv
+journal_entries.csv

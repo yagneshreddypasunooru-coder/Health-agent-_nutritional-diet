@@ -1,0 +1,3 @@
+-r requirements.txt
+langgraph==0.6.11
+langchain-openai==0.3.35

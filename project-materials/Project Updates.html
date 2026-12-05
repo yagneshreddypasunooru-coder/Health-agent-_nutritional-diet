@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Agent | Project updates</title>
+<style>
+:root{color-scheme:light;--ink:#18392f;--muted:#4c665b;--line:#dce7de;--surface:#fff;--background:#f4f7f1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--background);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:clamp(16px,5vw,60px)}
+header{padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+h1{margin:0 0 6px;font-size:clamp(32px,5vw,49px);line-height:1.1;letter-spacing:-.03em}
+h2{margin:0;font-size:18px}p{margin:6px 0;color:var(--muted)}
+ol{display:grid;gap:10px;padding:0;list-style:none}
+li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 17px}
+li small{display:block;color:var(--muted)}
+a{color:#176147}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Health Agent project updates</h1>
+    <p>Latest requests first. Each entry records the work completed for that request.</p>
+    <a href="http://127.0.0.1:8001/">Open the running app</a>
+  </header>
+  <ol id="updates">
+    <li><h2>Publish the Health Agent project to GitHub</h2><p>Prepared the app source, dependency lists, reports, screenshots, exercise videos, and desktop sync script for the existing GitHub repository. Added a repository README with local startup instructions.</p><small>README.md · .gitignore · application and project materials</small></li>
+    <li><h2>Draft WHOOP outreach for technical review and career opportunities</h2><p>Added a send-ready message seeking integration advice and relevant roles in software engineering, applied ML and computer vision, and wearable health data.</p><small>WHOOP Outreach Draft.txt</small></li>
+    <li><h2>Prepare a WHOOP developer review package</h2><p>Packaged the technical report, outreach draft, current source, original clips, setup guide, and synthetic screenshots for developer review.</p><small>Health Agent - WHOOP Review folder and ZIP</small></li>
+    <li><h2>Explain the requirements for a live WHOOP connection</h2><p>Documented developer app registration, the callback URI, server-side credentials, member consent, read scopes, refresh handling, and open approval questions.</p><small>WHOOP Integration Project Report.docx</small></li>
+    <li><h2>Generate a daily plan using WHOOP data and the body scan</h2><p>Added browser CSV import, recovery-based duration and effort suggestions, diet preferences, matching video links, and scan-triggered technique demos.</p><small>health_agent.py · daily-plan.js · body-scan.js · WALKTHROUGH.md</small></li>
+    <li><h2>Open a Desktop tab for prompt-by-prompt changes</h2><p>Added this log to the synced Desktop project folder and linked it from the dashboard.</p><small>Project Updates.html · sync-desktop.py · health_agent.py</small></li>
+    <li><h2>Align WHOOP readings with the application</h2><p>Added a manual WHOOP check-in above the dashboard. Recovery drives the workout suggestion. Sleep Performance, Strain, HRV, and resting heart rate appear as context.</p><small>health_agent.py · WALKTHROUGH.md</small></li>
+    <li><h2>Align the registration, dashboard, and workout layouts</h2><p>Grouped account actions and dashboard shortcuts, placed chat before the scan and workout library, and aligned cards, filters, and form controls across screen sizes.</p><small>health_agent.py</small></li>
+    <li><h2>Use the gender selected at registration for workout videos</h2><p>Made registration optional and added a gender choice that sets the initial instructor filter at sign-in. Existing users and guests can use any instructor.</p><small>health_agent.py · WALKTHROUGH.md</small></li>
+    <li><h2>Run the updated app</h2><p>Verified the local guest preview and opened the workout library.</p><small>Local preview · port 8001</small></li>
+    <li><h2>Keep the Desktop project current, including drafts and reports</h2><p>Set up a macOS background sync to copy saved project changes every minute while logged in. Verified the report, draft, source, guides, and screenshots in the Desktop bundle.</p><small>sync-desktop.py · Desktop project folder</small></li>
+    <li><h2>Offer Pilates, yoga, and other workout types</h2><p>Added a filterable library for strength, cardio, Pilates, yoga, dance, cycling, and mobility.</p><small>health_agent.py · project report · walkthrough</small></li>
+    <li><h2>Add realistic strength and cardio sessions</h2><p>Added published full-length videos with real instructors, including dumbbell strength, bodyweight strength, low-intensity cardio, and treadmill walking.</p><small>health_agent.py</small></li>
+    <li><h2>Organize the work as a Desktop project</h2><p>Packaged the app, videos, screenshots, formal Word report, and a setup and demo walkthrough.</p><small>Desktop Health Agent Project</small></li>
+    <li><h2>Save a progress draft with screenshots on the Desktop</h2><p>Created a Word draft with screenshots of the dashboard, scan and BMI panel, and exercise playback.</p><small>Health Agent Progress Draft.docx</small></li>
+    <li><h2>Explain the machine learning model</h2><p>Documented that MediaPipe Pose Landmarker Lite estimates 33 landmarks. App rules use joint-angle changes to match movements with exercises.</p><small>Project documentation</small></li>
+    <li><h2>Add skin, diet, external care, and exercise demos</h2><p>Added a skin self-check and an external-care checklist, meal ideas and a meal-plan shortcut, and three animated exercise clips.</p><small>health_agent.py · body-scan.js · workout-videos</small></li>
+    <li><h2>Let users try the app without registering</h2><p>Made the dashboard open directly in guest mode.</p><small>health_agent.py</small></li>
+    <li><h2>Track body movement and suggest exercises</h2><p>Added live joint tracking for knee bends, arm raises, and elbow bends and linked them to starter exercises.</p><small>health_agent.py · body-scan.js</small></li>
+    <li><h2>Scan with a camera or photo and show BMI and fitness guidance</h2><p>Added browser-based pose scanning, a BMI calculator using measured height and weight, and fitness guidance.</p><small>health_agent.py · body-scan.js</small></li>
+    <li><h2>Run the existing Health Agent</h2><p>Confirmed that the original local app responded on port 8000. Subsequent changes use the guest preview on port 8001.</p><small>Local preview</small></li>
+  </ol>
+</main>
+</body>
+</html>

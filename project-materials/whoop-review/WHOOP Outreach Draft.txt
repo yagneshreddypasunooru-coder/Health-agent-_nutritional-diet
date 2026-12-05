@@ -1,0 +1,13 @@
+Subject — WHOOP Recovery prototype and engineering opportunities
+
+Hi [Name],
+
+I’m a WHOOP member building Health Agent, a wellness prototype that uses Recovery readings to suggest a daily workout effort and duration. The app currently accepts manual readings or a WHOOP CSV export. It uses Python and FastAPI for the backend and Google MediaPipe for browser-based movement tracking, which matches observed movements to exercise demos.
+
+I’ve attached a short project report and a runnable source package with synthetic demo screenshots. I’d appreciate your guidance on the recommended OAuth setup for a read-only integration, particularly the callback configuration for local development and how to identify the current Recovery reading for a member’s daily plan.
+
+I’m also exploring opportunities at WHOOP in software engineering, applied machine learning and computer vision, and wearable health data. If this project aligns with work your team is doing, I’d appreciate a brief conversation or a pointer to a relevant team or opening. I’d be happy to walk you through the prototype.
+
+Thank you for your time,
+
+Yagnesh Reddy
